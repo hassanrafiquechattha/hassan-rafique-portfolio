@@ -1,3 +1,3 @@
-# Hassan Rafique — Portfolio
+# Hassan Rafique
 
-Dystopian orange-fog portfolio. Single self-contained index.html, deployed on Vercel.
+Portfolio of Hassan Rafique — software engineer. Single index.html, deployed on Vercel at https://hassan-rafique.vercel.app
